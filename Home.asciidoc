@@ -1,0 +1,4 @@
+Welcome to the La-Terminale-S wiki!
+git branch -M main
+git remote add origin https://github.com/TON_USERNAME/La-Terminale-S.git
+git push -u origin main
